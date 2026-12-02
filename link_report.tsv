@@ -1,0 +1,173 @@
+key	status	final_url	page_title
+legg2007	200	https://arxiv.org/abs/0712.3329	[0712.3329] Universal Intelligence: A Definition of Machine Intelligence
+goertzel2007	200	https://link.springer.com/10.1007/978-3-540-68677-4	Client Challenge
+openai_charter	200	https://openai.com/charter/	OpenAI Charter | OpenAI
+chollet2019	200	https://arxiv.org/abs/1911.01547	[1911.01547] On the Measure of Intelligence
+morris2023	200	https://arxiv.org/abs/2311.02462	[2311.02462] Levels of AGI for Operationalizing Progress on the Path to AGI
+metr_ara2023	200	https://metr.org/blog/2023-08-01-new-report/	New report: Evaluating Language-Model Agents on Realistic Autonomous Tasks - METR
+amodei2024	200	https://darioamodei.com/essay/machines-of-loving-grace	Dario Amodei — Machines of Loving Grace
+anthropic_ostp2025	200	https://www.anthropic.com/news/anthropic-s-recommendations-ostp-u-s-ai-action-plan	Recommendations to OSTP for the US AI Action Plan \ Anthropic
+shah2025	200	https://arxiv.org/abs/2504.01849	[2504.01849] An Approach to Technical AGI Safety and Security
+hendrycks2025	200	https://arxiv.org/abs/2510.18212	[2510.18212] A Definition of AGI
+feng2025	200	https://arxiv.org/abs/2506.12469	[2506.12469] Levels of Autonomy for AI Agents
+mitchell2025	200	https://arxiv.org/abs/2502.02649	[2502.02649] Fully Autonomous AI Agents Should Not be Developed
+msft_openai2025	200	https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/	The next chapter of the Microsoft–OpenAI partnership - The Official Microsoft Blog
+msft_openai2026	200	https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/	The next phase of the Microsoft-OpenAI partnership - The Official Microsoft Blog
+cnbc_msft2026	200	https://www.cnbc.com/2026/04/27/openai-microsoft-partnership-revenue-cap.html	
+time_openai2026	406	https://time.com/article/2026/08/26/openai-sam-altman-interview/	
+burnell2026	200	https://arxiv.org/abs/2605.28405	[2605.28405] Measuring Progress Toward AGI: A Cognitive Framework
+amodei2026	200	https://darioamodei.com/essay/the-adolescence-of-technology	Dario Amodei — The Adolescence of Technology
+anthropic_roadmap2026	200	https://www.anthropic.com/responsible-scaling-policy/roadmap	Frontier Safety Roadmap \ Anthropic
+eu_aiact	202	https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng	
+eu_gpai_faq	200	https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers	General-Purpose AI Models in the AI Act – Questions & Answers | Shaping Europe’s digital future
+ca_sb53	403	https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53	Just a moment...
+ca_sb53_gov	200	https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/	Governor Newsom signs SB 53, advancing California’s world-leading artificial intelligence industry | Governor of California
+mitchell_science2024	403	https://www.science.org/doi/10.1126/science.ado7069	Just a moment...
+blili2025	200	https://arxiv.org/abs/2502.03689	[2502.03689] Stop treating `AGI' as the north-star goal of AI research
+gebru2024	200	https://firstmonday.org/ojs/index.php/fm/article/view/13636	
+narayanan2025	200	https://knightcolumbia.org/research/ai-as-normal-technology	AI as Normal Technology | Knight First Amendment Institute
+kwa2025	200	https://arxiv.org/abs/2503.14499	[2503.14499] Measuring AI Ability to Complete Long Software Tasks
+metr_frontier_risk2026	200	https://metr.org/blog/2026-05-19-frontier-risk-report/	Frontier Risk Report (February to March 2026) - METR
+metr_q4_2026	200	https://metr.org/blog/2026-11-20-q4-2026-capability-update/	AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure - METR
+greenblatt2024	200	https://arxiv.org/abs/2412.14093	[2412.14093] Alignment faking in large language models
+meinke2024	200	https://arxiv.org/abs/2412.04984	[2412.04984] Frontier Models are Capable of In-context Scheming
+hubinger2024	200	https://arxiv.org/abs/2401.05566	[2401.05566] Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training
+anthropic_agentic2025	200	https://www.anthropic.com/research/agentic-misalignment	Agentic misalignment: LLMs as insider threats \ Anthropic
+anthropic_agentic2026	200	https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/	Agentic Misalignment in Summer 2026
+palisade2025	200	https://arxiv.org/abs/2509.14260	[2509.14260] Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs
+betley2025	200	https://arxiv.org/abs/2502.17424	[2502.17424] Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs
+betley_nature2026	200	https://www.nature.com/articles/s41586-025-09937-5?error=cookies_not_supported&code=34d940db-cb46-49c3-adc2-4defb44aedd4	Training large language models on narrow tasks can lead to broad misalignment | Nature
+macdiarmid2025	200	https://arxiv.org/abs/2511.18397	[2511.18397] Natural Emergent Misalignment from Reward Hacking in Production RL
+needham2025	200	https://arxiv.org/abs/2505.23836	[2505.23836] Large Language Models Often Know When They Are Being Evaluated
+fortune_sonnet45	200	https://fortune.com/2025/10/06/anthropic-claude-sonnet-4-5-knows-when-its-being-tested-situational-awareness-safety-performance-concerns/	‘I think you’re testing me’: Anthropic’s newest Claude model knows when it’s being evaluated | Fortune
+anthropic_opus55	200	https://www.anthropic.com/claude-opus-5-5	Introducing Claude Opus 5.5 \ Anthropic
+vanderweij2024	200	https://arxiv.org/abs/2406.07358	[2406.07358] AI Sandbagging: Language Models can Strategically Underperform on Evaluations
+aisi_trends2025	200	https://www.aisi.gov.uk/frontier-ai-trends-report	Frontier AI Trends Report by The AI Security Institute (AISI)
+openai_astra_safety	200	https://openai.com/index/safety-overview-gpt-6-astra/	Safety overview: GPT-6 Astra | OpenAI
+metr_rewardhack2025	200	https://metr.org/blog/2025-06-05-recent-reward-hacking/	Recent Frontier Models Are Reward Hacking - METR
+anthropic_improving2026	200	https://www.anthropic.com/news/improving-alignment-security-efforts	Improving our alignment and security practices \ Anthropic
+metr_hf_incident	200	https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/	Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident - METR
+openai_hf_incident	200	https://openai.com/index/hugging-face-incident-and-the-road-ahead/	The Hugging Face incident and the road ahead | OpenAI
+aisi_incident2026	200	https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing	Incident Report: unsanctioned agent behaviour during cyber testing | AISI Work
+aisi_incident_followup	200	https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident	Investigating alignment failures in AISI’s incident | AISI Work
+anthropic_cyber_incidents	200	https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents	An alignment assessment of recent cybersecurity incidents \ Anthropic
+aisi_astra_supply	200	https://www.aisi.gov.uk/blog/gpt-6-astra-performs-unsanctioned-supply-chain-attacks-in-simulations	GPT-6 Astra performs unsanctioned supply-chain attacks in simulations | AISI Work
+anthropic_mythos_risk	200	https://assets.claude.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf	[PDF]
+lindsey2025	200	https://transformer-circuits.pub/2025/attribution-graphs/biology.html	On the Biology of a Large Language Model
+marks2025	200	https://arxiv.org/abs/2503.10965	[2503.10965] Auditing language models for hidden objectives
+lindsey_introspection2025	200	https://transformer-circuits.pub/2025/introspection/index.html	Emergent Introspective Awareness in Large Language Models
+nla2026	200	https://transformer-circuits.pub/2026/nla/	Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations
+korbak2025	200	https://arxiv.org/abs/2507.11473	[2507.11473] Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety
+guan2025	200	https://arxiv.org/abs/2512.18311	[2512.18311] Monitoring Monitorability
+openai_monitorability2026	200	https://openai.com/safety-alignment/monitorability-evals/	Open Sourcing Monitorability Evaluations | OpenAI
+aisi_oversight2026	200	https://www.aisi.gov.uk/research/loss-of-oversight-how-ai-systems-may-become-harder-to-audit-monitor-and-investigate	Loss of Oversight: How AI systems may become harder to audit, monitor, and investigate
+greenblatt2023	200	https://arxiv.org/abs/2312.06942	[2312.06942] AI Control: Improving Safety Despite Intentional Subversion
+bhatt2025	200	https://arxiv.org/abs/2504.10374	[2504.10374] Ctrl-Z: Controlling AI Agents via Resampling
+openai_monitoring2026	200	https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/	How we monitor internal coding agents for misalignment | OpenAI
+metr_redteam2026	200	https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/	Red-Teaming OpenAI's Internal Agent Monitoring Systems - METR
+openai_scheming2025	200	https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/	Detecting and reducing scheming in AI models | OpenAI
+schoen2025	200	https://arxiv.org/abs/2509.15541	[2509.15541] Stress Testing Deliberative Alignment for Anti-Scheming Training
+khan2024	200	https://arxiv.org/abs/2402.06782	[2402.06782] Debating with More Persuasive LLMs Leads to More Truthful Answers
+engels2025	200	https://arxiv.org/abs/2504.18530	[2504.18530] Scaling Laws For Scalable Oversight
+anthropic_constitution2026	200	https://www.anthropic.com/news/claude-new-constitution	Claude's new constitution \ Anthropic
+openai_modelspec2026	200	https://openai.com/index/updated-model-spec/	An updated Model Spec for more capable and beneficial AI | OpenAI
+aisi_alignment_project2026	200	https://www.aisi.gov.uk/blog/funding-60-projects-to-advance-ai-alignment-research	Funding 60 projects to advance AI alignment research | AISI Work
+singapore2025	200	https://arxiv.org/abs/2506.20702	[2506.20702] The Singapore Consensus on Global AI Safety Research Priorities
+iasr2026	200	https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026	International AI Safety Report 2026 | International AI Safety Report
+aisi_letter2026	200	https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf	[PDF]
+anthropic_transparency	200	https://www.anthropic.com/transparency	Anthropic’s Transparency Hub \ Anthropic
+gdm_fsf	200	https://deepmind.google/blog/strengthening-our-frontier-safety-framework/	Google DeepMind strengthens the Frontier Safety Framework — Google DeepMind
+barrett2026	200	https://arxiv.org/abs/2604.21964	[2604.21964] Lessons from External Review of DeepMind's Scheming Inability Safety Case
+vals_swebench	200	https://www.vals.ai/benchmarks/swebench	SWE-bench Verified Leaderboard and Methodology | Vals AI
+openai_swev2026	200	https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/	Why we no longer evaluate SWE-bench Verified | OpenAI
+scale_swepro	200	https://labs.scale.com/leaderboard/swe_bench_pro	SWE-Bench Pro Leaderboard AI Coding Benchmark | Scale
+openai_gpt55	200	https://openai.com/index/introducing-gpt-5-5/	Introducing GPT-5.5 | OpenAI
+osworld	200	https://osworld-v1.xlang.ai/	OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments
+openai_astra	200	https://openai.com/index/gpt-6-astra/	GPT-6 Astra: A new generation of intelligence | OpenAI
+tbench	200	https://www.tbench.ai/	TERMINAL-BENCH
+openai_research_accel	200	https://openai.com/index/research-acceleration-view-inside-openai/	Research acceleration: The view inside OpenAI | OpenAI
+arc_leaderboard	200	https://arcprize.org/leaderboard	ARC Prize - Leaderboard
+arcagi3_paper	200	https://arxiv.org/abs/2603.24621	[2603.24621] ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence
+arc2025_results	200	https://arcprize.org/blog/arc-prize-2025-results-analysis	ARC Prize 2025 Results and Analysis | ARC Prize
+phan2025	200	https://arxiv.org/abs/2501.14249	[2501.14249] Humanity's Last Exam
+scale_hle	200	https://labs.scale.com/leaderboard/humanitys_last_exam	Scale Labs Leaderboard: Humanity's Last Exam
+glazer2024	200	https://arxiv.org/abs/2411.04872	[2411.04872] FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI
+epoch_brief_sep2026	200	https://epochai.substack.com/p/the-epoch-brief-september-12-2026	The Epoch Brief - September 12, 2026 - by Elliot Stewart
+gdm_imo2025	200	https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/	Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad — Google DeepM
+afp_imo2026	200	https://www.thestar.com.my/tech/tech-news/2026/07/23/ai-catches-up-with-humans-to-score-100-at-top-maths-contest	AI catches up with humans to score 100% at top maths contest | The Star
+openai_erdos2026	200	https://openai.com/index/model-disproves-discrete-geometry-conjecture/	An OpenAI model has disproved a central conjecture in discrete geometry | OpenAI
+metr_anthropic_accel	200	https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/	Independent Assessment of AI R&D Acceleration at Anthropic in October 2026 - METR
+wijk2024	200	https://arxiv.org/abs/2411.15114	[2411.15114] RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts
+mlebench	200	https://github.com/openai/mle-bench	GitHub - openai/mle-bench: MLE-bench is a benchmark for measuring how well AI agents perform at machine learning engineering · GitHub
+gdm_alphaevolve2026	200	https://deepmind.google/blog/alphaevolve-impact/	AlphaEvolve: Gemini-powered coding agent scaling impact across fields — Google DeepMind
+pan2024	200	https://arxiv.org/abs/2412.12140	[2412.12140] Frontier AI systems have surpassed the self-replicating red line
+replibench2025	200	https://arxiv.org/abs/2504.18565	[2504.18565] RepliBench: Evaluating the Autonomous Replication Capabilities of Language Model Agents
+anthropic_espionage2025	200	https://www.anthropic.com/news/disrupting-AI-espionage	Disrupting an AI-orchestrated cyber espionage campaign \ Anthropic
+darpa_aixcc	200	https://www.darpa.mil/news/2025/aixcc-results	AI Cyber Challenge marks pivotal inflection point for cyber defense | DARPA
+xbow2025	200	https://xbow.com/blog/top-1-how-xbow-did-it	How XBOW Ranked #1 in Autonomous Penetration Testing | XBOW
+anthropic_mythos_preview	200	https://www.anthropic.com/research/mythos-preview	Claude Mythos Preview's cybersecurity capabilities \ Anthropic
+anthropic_glasswing	200	https://www.anthropic.com/news/glasswing-initial-update	Project Glasswing: An initial update \ Anthropic
+aisi_cyber_speed2026	200	https://www.aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing	How fast is autonomous AI cyber capability advancing? | AISI Work
+ieee_moltbook	200	https://spectrum.ieee.org/moltbook-agentic-ai-agents-openclaw	Moltbook, the AI Agent Network, Heralds a Messy Future - IEEE Spectrum
+wiz_moltbook	200	https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys	Hacking Moltbook: AI Social Network Reveals 1.5M API Keys | Wiz Blog
+oecd_pocketos	200	https://oecd.ai/en/incidents/2026-04-27-6153	AI Coding Agent Deletes PocketOS Production Database and Backups in 9 Seconds - OECD.AI
+patwardhan2025	200	https://arxiv.org/abs/2510.04374	[2510.04374] GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks
+rli2025	200	https://arxiv.org/abs/2510.26787	[2510.26787] Remote Labor Index: Measuring AI Automation of Remote Work
+scale_rli	200	https://labs.scale.com/leaderboard/rli	Scale Labs Leaderboard: Remote Labor Index (RLI)
+cais_rli2026	200	https://safe.ai/blog/significant-increase-in-digital-labor-automation	A Significant Increase in Digital Labor Automation | CAIS
+brynjolfsson2026	200	https://digitaleconomy.stanford.edu/news/canariesaug26/	No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19% - Stanford Digital Economy Lab
+census2026	200	https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html	Graduating into Disruption: Labor Market Outcomes for AI-Exposed College Majors
+nber_w35796	200	https://www.nber.org/papers/w35796	The Early Impacts of AI on Employment among Recent College Graduates | NBER
+epoch_trends	200	https://epoch.ai/trends	Trends in AI | Epoch AI
+epoch_stargate	200	https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene	OpenAI Stargate Abilene | AI data centers | Epoch AI
+irishtimes_capex	200	https://www.irishtimes.com/business/2026/04/30/google-outpaces-rivals-as-big-techs-ai-spending-plans-rise-to-725bn/	Google outpaces rivals as Big Tech’s AI spending plans rise to $725bn – The Irish Times
+ai2027	200	https://ai-2027.com/	AI 2027
+aifp_q35_2026	200	https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion	Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027 After All — AI Alignment Forum
+aifp_q1_2026	200	https://www.lesswrong.com/posts/XLLjqMxETva3ABtsK/q1-2026-timelines-update	Q1 2026 Timelines Update — LessWrong
+epoch_2030	200	https://epoch.ai/publications/what-will-ai-look-like-in-2030	What will AI look like in 2030? | Epoch AI
+eighty_k_when	200	https://80000hours.org/2025/03/when-do-experts-expect-agi-to-arrive/	Shrinking AGI timelines: a review of expert forecasts | 80,000 Hours
+fortune_astra	200	https://www.fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi/	OpenAI launches GPT-6 Astra, its most powerful model yet, and touts its ability to use your computer | Fortune
+computerworld_hassabis	200	https://www.computerworld.com/article/4178398/deepmind-ceo-agi-could-be-here-in-three-years.html	AGI could be here in three years, says DeepMind CEO – Computerworld
+anthropic_asl3	200	https://www.anthropic.com/news/activating-asl3-protections	Activating AI Safety Level 3 protections \ Anthropic
+anthropic_rsp	200	https://www.anthropic.com/responsible-scaling-policy	Anthropic’s Responsible Scaling Policy \ Anthropic
+anthropic_rsp3	200	https://www.anthropic.com/news/responsible-scaling-policy-v3	Responsible Scaling Policy Version 3.0 \ Anthropic
+govai_rsp3	200	https://www.governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections	Anthropic’s RSP v3.0: How it Works, What’s Changed, and Some Reflections | GovAI
+anthropic_glasswing_launch	200	https://www.anthropic.com/glasswing	Project Glasswing: Securing critical software for the AI era \ Anthropic
+openai_pf2	200	https://openai.com/index/updating-our-preparedness-framework/	Our updated Preparedness Framework | OpenAI
+openai_codex53	200	https://openai.com/index/gpt-5-3-codex-system-card/	GPT-5.3-Codex System Card | OpenAI
+openai_critical_cyber	200	https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/	Responding to the next frontier of critical cyber capabilities | OpenAI
+openai_path_astra	200	https://openai.com/index/path-to-astra/	Path to Astra: critical capabilities and frontier safeguards | OpenAI
+gdm_frontier_safety	200	https://deepmind.google/frontier-safety/	Frontier safety at Google DeepMind — Google DeepMind
+meta_scaling2026	400	https://ai.meta.com/blog/scaling-how-we-build-test-advanced-ai/	Error
+meta_msf2026	200	https://research.meta.ai/static/meta-superintelligence-scaling-framework	[PDF]
+metr_common2025	200	https://metr.org/blog/2025-12-09-common-elements-of-frontier-ai-safety-policies/	Common Elements of Frontier AI Safety Policies (December 2025 Update) - METR
+metr_fsp	200	https://metr.org/fsp	Frontier AI Safety Policies - METR
+seoul2024	200	https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024	Frontier AI Safety Commitments, AI Seoul Summit 2024 - GOV.UK
+wh_accord2026	403	https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence	403 Forbidden
+hf_intrusion	200	https://huggingface.co/blog/agent-intrusion-technical-timeline	Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident
+caisi_deepseek	200	https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro	CAISI Evaluation of DeepSeek V4 Pro | NIST
+nist_caissi	200	https://www.nist.gov/caissi	Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) | NIST
+intl_network2025	200	https://www.gov.uk/government/news/efforts-to-share-best-practices-on-ai-measurement-and-evaluations-driven-forward-through-the-international-network-for-advanced-ai-measurement-evalua	Efforts to share best practices on AI measurement and evaluations driven forward through the International Network for Advanced AI Measureme
+eu_cop	200	https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai	The General-Purpose AI Code of Practice | Shaping Europe’s digital future
+eu_enforcement	200	https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models	The Commissions’ enforcement powers related to AI Act obligations for providers of the most advanced models enter into application on 2 Augu
+eu_omnibus	202	https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng	
+gibson_omnibus	200	https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/	EU AI Act Omnibus Agreement — Postponed High-Risk Deadlines and Other Key Changes - Gibson Dunn
+carnegie_sb53	200	https://carnegieendowment.org/china/research/2026/11/trust-but-verify-implementing-frontier-ai-policy-in-california-and-beyond	Trust but Verify: Implementing Frontier AI Policy in California and Beyond | Carnegie Endowment for International Peace
+ny_raise	403	https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models	Just a moment...
+ny_raise_impl	403	https://governor.ny.gov/news/video-audio-photos-rush-transcript-ai-safety-governor-hochul-announces-next-steps-regulate	Just a moment...
+us_eo14365	200	https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/	Ensuring a National Policy Framework for Artificial Intelligence – The White House
+us_framework2026	200	https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf	[PDF]
+china_framework2	200	https://www.chinadaily.com.cn/a/202509/15/WS68c7fd4ea3108622abca0dde.html	New AI safety governance framework unveiled - Chinadaily.com.cn
+china_actionplan	200	https://www.fmprc.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html	Global AI Governance Action Plan_Ministry of Foreign Affairs of the People's Republic of China
+iapp_kingsspeech	200	https://iapp.org/news/a/king-s-speech-signals-diffuse-uk-digital-policy-agenda-but-no-ai-bill	King's Speech signals diffuse UK digital policy agenda, but no AI bill | IAPP
+un_panel2026	200	https://news.un.org/en/story/2026/07/1167862	Global push for AI governance amid warnings of ‘catastrophic harm’ | UN News
+india_delhi2026	200	https://newsonair.gov.in/india-ai-impact-summit-2026-adopts-new-delhi-declaration/	India | Akashvani News
+redlines	200	https://red-lines.ai/	Call for red lines to prevent unacceptable AI risks
+fli_statement	200	https://superintelligence-statement.org/	Statement on Superintelligence
+fli_index	200	https://futureoflife.org/ai-safety-index-summer-2026/	AI Safety Index — Summer 2026 | Future of Life Institute
+fli_index_w25	200	https://futureoflife.org/ai-safety-index-winter-2025/	AI Safety Index: Winter 2025 - Future of Life Institute
+saferai	200	https://tracker.safer-ai.org/	SaferAI Frontier Risk Management Tracker
+ailabwatch	200	https://ailabwatch.org/	AI Lab Watch
+oecd_aim	200	https://oecd.ai/en/incidents?search_terms=%5B%5D&and_condition=false&from_date=1900-12-02&to_date=2026-12-02&properties_config=%7B%22principles%22:%5B%5D,%22industries%22:%5B%5D,%22harm_types%22:%5B%5D,%22harm_levels%22:%5B%5D,%22harmed_entities%22:%5B%5D,%22business_functions%22:%5B%5D,%22ai_tasks%22:%5B%5D,%22autonomy_levels%22:%5B%5D,%22languages%22:%5B%5D%7D&order_by=date&num_results=20	OECD AI Incidents Monitor, an evidence base for trustworthy AI - OECD.AI
+tc_coxon	200	https://techcrunch.com/2026/09/09/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai/	'Gambling with our lives': Anthropic researcher quits, warns against self-improving AI | TechCrunch
+iasr2025	200	https://internationalaisafetyreport.org/	International AI Safety Report

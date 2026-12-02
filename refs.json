@@ -1,0 +1,1378 @@
+{
+ "legg2007": {
+  "authors": "Legg, S. & Hutter, M.",
+  "date": "2007",
+  "title": "Universal Intelligence: A Definition of Machine Intelligence",
+  "venue": "Minds and Machines 17(4), 391–444",
+  "url": "https://arxiv.org/abs/0712.3329",
+  "type": "paper"
+ },
+ "goertzel2007": {
+  "authors": "Goertzel, B. & Pennachin, C. (eds.)",
+  "date": "2007",
+  "title": "Artificial General Intelligence",
+  "venue": "Springer, Cognitive Technologies",
+  "url": "https://doi.org/10.1007/978-3-540-68677-4",
+  "type": "paper"
+ },
+ "openai_charter": {
+  "authors": "OpenAI",
+  "date": "2018",
+  "title": "OpenAI Charter",
+  "venue": "",
+  "url": "https://openai.com/charter/",
+  "type": "official"
+ },
+ "chollet2019": {
+  "authors": "Chollet, F.",
+  "date": "2019",
+  "title": "On the Measure of Intelligence",
+  "venue": "arXiv:1911.01547",
+  "url": "https://arxiv.org/abs/1911.01547",
+  "type": "preprint"
+ },
+ "morris2023": {
+  "authors": "Morris, M. R., Sohl-Dickstein, J., Fiedel, N., Warkentin, T., Dafoe, A., Faust, A., Farabet, C. & Legg, S. (Google DeepMind)",
+  "date": "2023, rev. 2025",
+  "title": "Levels of AGI for Operationalizing Progress on the Path to AGI",
+  "venue": "arXiv:2311.02462",
+  "url": "https://arxiv.org/abs/2311.02462",
+  "type": "preprint"
+ },
+ "metr_ara2023": {
+  "authors": "Barnes, B. (METR, then ARC Evals)",
+  "date": "31 Jul 2023",
+  "title": "New report: Evaluating Language-Model Agents on Realistic Autonomous Tasks",
+  "venue": "",
+  "url": "https://metr.org/blog/2023-08-01-new-report/",
+  "type": "report"
+ },
+ "amodei2024": {
+  "authors": "Amodei, D.",
+  "date": "Oct 2024",
+  "title": "Machines of Loving Grace: How AI Could Transform the World for the Better",
+  "venue": "",
+  "url": "https://www.darioamodei.com/essay/machines-of-loving-grace",
+  "type": "essay"
+ },
+ "anthropic_ostp2025": {
+  "authors": "Anthropic",
+  "date": "6 Mar 2025",
+  "title": "Anthropic's recommendations to OSTP for the U.S. AI Action Plan",
+  "venue": "",
+  "url": "https://www.anthropic.com/news/anthropic-s-recommendations-ostp-u-s-ai-action-plan",
+  "type": "official"
+ },
+ "shah2025": {
+  "authors": "Shah, R., Irpan, A., Turner, A. M., et al. (Google DeepMind)",
+  "date": "Apr 2025",
+  "title": "An Approach to Technical AGI Safety and Security",
+  "venue": "arXiv:2504.01849",
+  "url": "https://arxiv.org/abs/2504.01849",
+  "type": "preprint"
+ },
+ "hendrycks2025": {
+  "authors": "Hendrycks, D., Song, D., Szegedy, C., Lee, H., Gal, Y., Brynjolfsson, E., et al.",
+  "date": "Oct 2025, rev. Dec 2025",
+  "title": "A Definition of AGI",
+  "venue": "arXiv:2510.18212",
+  "url": "https://arxiv.org/abs/2510.18212",
+  "type": "preprint"
+ },
+ "feng2025": {
+  "authors": "Feng, K. J. K., McDonald, D. W. & Zhang, A. X.",
+  "date": "Jun 2025",
+  "title": "Levels of Autonomy for AI Agents",
+  "venue": "arXiv:2506.12469",
+  "url": "https://arxiv.org/abs/2506.12469",
+  "type": "preprint"
+ },
+ "mitchell2025": {
+  "authors": "Mitchell, M., Ghosh, A., Luccioni, A. S. & Pistilli, G.",
+  "date": "Feb 2025",
+  "title": "Fully Autonomous AI Agents Should Not be Developed",
+  "venue": "arXiv:2502.02649",
+  "url": "https://arxiv.org/abs/2502.02649",
+  "type": "preprint"
+ },
+ "msft_openai2025": {
+  "authors": "Microsoft",
+  "date": "28 Oct 2025",
+  "title": "The next chapter of the Microsoft–OpenAI partnership",
+  "venue": "Official Microsoft Blog",
+  "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/",
+  "type": "official"
+ },
+ "msft_openai2026": {
+  "authors": "Microsoft",
+  "date": "27 Apr 2026",
+  "title": "The next phase of the Microsoft-OpenAI partnership",
+  "venue": "Official Microsoft Blog",
+  "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/",
+  "type": "official"
+ },
+ "cnbc_msft2026": {
+  "authors": "Capoot, A. (CNBC)",
+  "date": "27 Apr 2026",
+  "title": "OpenAI shakes up partnership with Microsoft, capping revenue share payments",
+  "venue": "CNBC",
+  "url": "https://www.cnbc.com/2026/04/27/openai-microsoft-partnership-revenue-cap.html",
+  "type": "news"
+ },
+ "time_openai2026": {
+  "authors": "Heath, A. (TIME)",
+  "date": "26 Aug 2026",
+  "title": "Inside OpenAI's Reboot",
+  "venue": "TIME",
+  "url": "https://time.com/article/2026/08/26/openai-sam-altman-interview/",
+  "type": "news"
+ },
+ "burnell2026": {
+  "authors": "Burnell, R., Yamamori, Y., Firat, O., et al., incl. Morris, M. R., Dafoe, A., Botvinick, M. & Legg, S. (Google DeepMind)",
+  "date": "May 2026",
+  "title": "Measuring Progress Toward AGI: A Cognitive Framework",
+  "venue": "arXiv:2605.28405",
+  "url": "https://arxiv.org/abs/2605.28405",
+  "type": "preprint"
+ },
+ "amodei2026": {
+  "authors": "Amodei, D.",
+  "date": "Jan 2026",
+  "title": "The Adolescence of Technology: Confronting and Overcoming the Risks of Powerful AI",
+  "venue": "",
+  "url": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+  "type": "essay"
+ },
+ "anthropic_roadmap2026": {
+  "authors": "Anthropic",
+  "date": "updated 19 Oct 2026",
+  "title": "Frontier Safety Roadmap",
+  "venue": "",
+  "url": "https://www.anthropic.com/responsible-scaling-policy/roadmap",
+  "type": "official"
+ },
+ "eu_aiact": {
+  "authors": "European Parliament & Council of the EU",
+  "date": "2024",
+  "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 51",
+  "venue": "Official Journal of the EU",
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+  "type": "law"
+ },
+ "eu_gpai_faq": {
+  "authors": "European Commission",
+  "date": "updated 9 Sep 2025",
+  "title": "General-Purpose AI Models in the AI Act – Questions & Answers",
+  "venue": "Shaping Europe's digital future",
+  "url": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers",
+  "type": "official"
+ },
+ "ca_sb53": {
+  "authors": "California Legislature (Sen. Wiener)",
+  "date": "29 Sep 2025",
+  "title": "SB 53, Transparency in Frontier Artificial Intelligence Act",
+  "venue": "",
+  "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53",
+  "type": "law"
+ },
+ "ca_sb53_gov": {
+  "authors": "Office of Governor Gavin Newsom",
+  "date": "29 Sep 2025",
+  "title": "Governor Newsom signs SB 53, advancing California's world-leading artificial intelligence industry",
+  "venue": "",
+  "url": "https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/",
+  "type": "official"
+ },
+ "mitchell_science2024": {
+  "authors": "Mitchell, M.",
+  "date": "Mar 2024",
+  "title": "Debates on the nature of artificial general intelligence",
+  "venue": "Science 383(6689)",
+  "url": "https://doi.org/10.1126/science.ado7069",
+  "type": "paper"
+ },
+ "blili2025": {
+  "authors": "Blili-Hamelin, B., Graziul, C., Hancox-Li, L., et al.",
+  "date": "Feb 2025",
+  "title": "Stop treating 'AGI' as the north-star goal of AI research",
+  "venue": "ICML 2025 position paper; arXiv:2502.03689",
+  "url": "https://arxiv.org/abs/2502.03689",
+  "type": "paper"
+ },
+ "gebru2024": {
+  "authors": "Gebru, T. & Torres, É. P.",
+  "date": "Apr 2024",
+  "title": "The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence",
+  "venue": "First Monday 29(4)",
+  "url": "https://firstmonday.org/ojs/index.php/fm/article/view/13636",
+  "type": "paper"
+ },
+ "narayanan2025": {
+  "authors": "Narayanan, A. & Kapoor, S.",
+  "date": "15 Apr 2025",
+  "title": "AI as Normal Technology",
+  "venue": "Knight First Amendment Institute",
+  "url": "https://knightcolumbia.org/content/ai-as-normal-technology",
+  "type": "essay"
+ },
+ "kwa2025": {
+  "authors": "Kwa, T., West, B., Becker, J., et al. (METR)",
+  "date": "Mar 2025, rev. Jul 2026",
+  "title": "Measuring AI Ability to Complete Long Software Tasks",
+  "venue": "arXiv:2503.14499",
+  "url": "https://arxiv.org/abs/2503.14499",
+  "type": "preprint"
+ },
+ "metr_frontier_risk2026": {
+  "authors": "METR",
+  "date": "19 May 2026",
+  "title": "Frontier Risk Report (February to March 2026)",
+  "venue": "",
+  "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+  "type": "report"
+ },
+ "metr_q4_2026": {
+  "authors": "METR",
+  "date": "20 Nov 2026",
+  "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+  "venue": "",
+  "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+  "type": "report"
+ },
+ "greenblatt2024": {
+  "authors": "Greenblatt, R., Denison, C., Wright, B., Roger, F., et al. (Anthropic & Redwood Research)",
+  "date": "Dec 2024",
+  "title": "Alignment faking in large language models",
+  "venue": "arXiv:2412.14093",
+  "url": "https://arxiv.org/abs/2412.14093",
+  "type": "preprint"
+ },
+ "meinke2024": {
+  "authors": "Meinke, A., Schoen, B., Scheurer, J., Balesni, M., Shah, R. & Hobbhahn, M. (Apollo Research)",
+  "date": "Dec 2024",
+  "title": "Frontier Models are Capable of In-context Scheming",
+  "venue": "arXiv:2412.04984",
+  "url": "https://arxiv.org/abs/2412.04984",
+  "type": "preprint"
+ },
+ "hubinger2024": {
+  "authors": "Hubinger, E., et al. (Anthropic)",
+  "date": "Jan 2024",
+  "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+  "venue": "arXiv:2401.05566",
+  "url": "https://arxiv.org/abs/2401.05566",
+  "type": "preprint"
+ },
+ "anthropic_agentic2025": {
+  "authors": "Anthropic",
+  "date": "20 Jun 2025",
+  "title": "Agentic misalignment: How LLMs could be insider threats",
+  "venue": "",
+  "url": "https://www.anthropic.com/research/agentic-misalignment",
+  "type": "report"
+ },
+ "anthropic_agentic2026": {
+  "authors": "Lynch, A., Hughes, J., Serrano, A., Kirk, R. & Bowman, S. (Anthropic & UK AISI)",
+  "date": "13 Jul 2026",
+  "title": "Agentic Misalignment in Summer 2026",
+  "venue": "Anthropic Alignment Science Blog",
+  "url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+  "type": "report"
+ },
+ "palisade2025": {
+  "authors": "Schlatter, J., Weinstein-Raun, B. & Ladish, J. (Palisade Research)",
+  "date": "Sep 2025, rev. Jan 2026",
+  "title": "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs",
+  "venue": "arXiv:2509.14260",
+  "url": "https://arxiv.org/abs/2509.14260",
+  "type": "preprint"
+ },
+ "betley2025": {
+  "authors": "Betley, J., Tan, D., Warncke, N., et al.",
+  "date": "Feb 2025",
+  "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+  "venue": "ICML 2025; arXiv:2502.17424",
+  "url": "https://arxiv.org/abs/2502.17424",
+  "type": "paper"
+ },
+ "betley_nature2026": {
+  "authors": "Betley, J., et al.",
+  "date": "14 Jan 2026",
+  "title": "Training large language models on narrow tasks can lead to broad misalignment",
+  "venue": "Nature 649, 584–589",
+  "url": "https://www.nature.com/articles/s41586-025-09937-5",
+  "type": "paper"
+ },
+ "macdiarmid2025": {
+  "authors": "MacDiarmid, M., et al. (Anthropic)",
+  "date": "Nov 2025",
+  "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+  "venue": "arXiv:2511.18397",
+  "url": "https://arxiv.org/abs/2511.18397",
+  "type": "preprint"
+ },
+ "needham2025": {
+  "authors": "Needham, J., Edkins, G., Pimpale, G., Bartsch, H. & Hobbhahn, M.",
+  "date": "May 2025",
+  "title": "Large Language Models Often Know When They Are Being Evaluated",
+  "venue": "arXiv:2505.23836",
+  "url": "https://arxiv.org/abs/2505.23836",
+  "type": "preprint"
+ },
+ "fortune_sonnet45": {
+  "authors": "Nolan, B. (Fortune)",
+  "date": "6 Oct 2025",
+  "title": "'I think you're testing me': Anthropic's newest Claude model knows when it's being evaluated",
+  "venue": "Fortune",
+  "url": "https://fortune.com/2025/10/06/anthropic-claude-sonnet-4-5-knows-when-its-being-tested-situational-awareness-safety-performance-concerns/",
+  "type": "news"
+ },
+ "anthropic_opus55": {
+  "authors": "Anthropic",
+  "date": "22 Sep 2026",
+  "title": "Introducing Claude Opus 5.5",
+  "venue": "",
+  "url": "https://www.anthropic.com/news/claude-opus-5-5",
+  "type": "official"
+ },
+ "vanderweij2024": {
+  "authors": "van der Weij, T., Hofstätter, F., Jaffe, O., Brown, S. F. & Ward, F. R.",
+  "date": "Jun 2024",
+  "title": "AI Sandbagging: Language Models can Strategically Underperform on Evaluations",
+  "venue": "arXiv:2406.07358",
+  "url": "https://arxiv.org/abs/2406.07358",
+  "type": "preprint"
+ },
+ "aisi_trends2025": {
+  "authors": "UK AI Security Institute",
+  "date": "Dec 2025",
+  "title": "Frontier AI Trends Report",
+  "venue": "",
+  "url": "https://www.aisi.gov.uk/frontier-ai-trends-report",
+  "type": "report"
+ },
+ "openai_astra_safety": {
+  "authors": "OpenAI",
+  "date": "3 Sep 2026",
+  "title": "Safety overview: GPT-6 Astra",
+  "venue": "",
+  "url": "https://openai.com/index/safety-overview-gpt-6-astra",
+  "type": "official"
+ },
+ "metr_rewardhack2025": {
+  "authors": "METR",
+  "date": "5 Jun 2025",
+  "title": "Recent Frontier Models Are Reward Hacking",
+  "venue": "",
+  "url": "https://metr.org/blog/2025-06-05-recent-reward-hacking/",
+  "type": "report"
+ },
+ "anthropic_improving2026": {
+  "authors": "Anthropic",
+  "date": "31 Aug 2026",
+  "title": "Improving our alignment and security practices",
+  "venue": "",
+  "url": "https://anthropic.com/news/improving-alignment-security-efforts",
+  "type": "official"
+ },
+ "metr_hf_incident": {
+  "authors": "Greenblatt, R., Cotra, A. & Wijk, H. (METR)",
+  "date": "26 Aug 2026",
+  "title": "Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident",
+  "venue": "",
+  "url": "https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/",
+  "type": "report"
+ },
+ "openai_hf_incident": {
+  "authors": "OpenAI",
+  "date": "Aug 2026",
+  "title": "The Hugging Face incident and the road ahead",
+  "venue": "",
+  "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead",
+  "type": "official"
+ },
+ "aisi_incident2026": {
+  "authors": "UK AI Security Institute",
+  "date": "4 Aug 2026",
+  "title": "Incident Report: unsanctioned agent behaviour during cyber testing",
+  "venue": "",
+  "url": "https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+  "type": "report"
+ },
+ "aisi_incident_followup": {
+  "authors": "UK AI Security Institute",
+  "date": "23 Oct 2026",
+  "title": "Investigating alignment failures in AISI's incident",
+  "venue": "",
+  "url": "https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident",
+  "type": "report"
+ },
+ "anthropic_cyber_incidents": {
+  "authors": "Anthropic",
+  "date": "9 Sep 2026",
+  "title": "An alignment assessment of recent cybersecurity incidents",
+  "venue": "",
+  "url": "https://www.anthropic.com/news/alignment-assessment-cybersecurity-incidents",
+  "type": "report"
+ },
+ "aisi_astra_supply": {
+  "authors": "UK AI Security Institute",
+  "date": "28 Sep 2026",
+  "title": "GPT-6 Astra performs unsanctioned supply-chain attacks in simulations",
+  "venue": "",
+  "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-performs-unsanctioned-supply-chain-attacks-in-simulations",
+  "type": "report"
+ },
+ "anthropic_mythos_risk": {
+  "authors": "Anthropic",
+  "date": "Apr 2026",
+  "title": "Alignment Risk Update: Claude Mythos Preview",
+  "venue": "",
+  "url": "https://www-cdn.anthropic.com/3edfc1a7f947aa81841cf88305cb513f184c36ae.pdf",
+  "type": "report"
+ },
+ "lindsey2025": {
+  "authors": "Lindsey, J., et al. (Anthropic)",
+  "date": "27 Mar 2025",
+  "title": "On the Biology of a Large Language Model",
+  "venue": "Transformer Circuits Thread",
+  "url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html",
+  "type": "report"
+ },
+ "marks2025": {
+  "authors": "Marks, S., et al. (Anthropic)",
+  "date": "Mar 2025",
+  "title": "Auditing language models for hidden objectives",
+  "venue": "arXiv:2503.10965",
+  "url": "https://arxiv.org/abs/2503.10965",
+  "type": "preprint"
+ },
+ "lindsey_introspection2025": {
+  "authors": "Lindsey, J. (Anthropic)",
+  "date": "29 Oct 2025",
+  "title": "Emergent Introspective Awareness in Large Language Models",
+  "venue": "Transformer Circuits Thread",
+  "url": "https://transformer-circuits.pub/2025/introspection/index.html",
+  "type": "report"
+ },
+ "nla2026": {
+  "authors": "Fraser-Taliente, K., Kantamneni, S., Ong, E., et al. (Anthropic)",
+  "date": "7 May 2026",
+  "title": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations",
+  "venue": "Transformer Circuits Thread",
+  "url": "https://transformer-circuits.pub/2026/nla/",
+  "type": "report"
+ },
+ "korbak2025": {
+  "authors": "Korbak, T., Balesni, M., Barnes, E., Bengio, Y., Benton, J., et al.",
+  "date": "Jul 2025",
+  "title": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety",
+  "venue": "arXiv:2507.11473",
+  "url": "https://arxiv.org/abs/2507.11473",
+  "type": "preprint"
+ },
+ "guan2025": {
+  "authors": "Guan, M. Y., Wang, M., Carroll, M., et al. (OpenAI)",
+  "date": "Dec 2025",
+  "title": "Monitoring Monitorability",
+  "venue": "arXiv:2512.18311",
+  "url": "https://arxiv.org/abs/2512.18311",
+  "type": "preprint"
+ },
+ "openai_monitorability2026": {
+  "authors": "OpenAI",
+  "date": "23 Apr 2026",
+  "title": "Open Sourcing Monitorability Evaluations",
+  "venue": "",
+  "url": "https://openai.com/safety-alignment/monitorability-evals/",
+  "type": "official"
+ },
+ "aisi_oversight2026": {
+  "authors": "UK AI Security Institute",
+  "date": "21 May 2026",
+  "title": "Loss of Oversight: How AI systems may become harder to audit, monitor and investigate",
+  "venue": "",
+  "url": "https://www.aisi.gov.uk/research/loss-of-oversight-how-ai-systems-may-become-harder-to-audit-monitor-and-investigate",
+  "type": "report"
+ },
+ "greenblatt2023": {
+  "authors": "Greenblatt, R., Shlegeris, B., Sachan, K. & Roger, F.",
+  "date": "Dec 2023",
+  "title": "AI Control: Improving Safety Despite Intentional Subversion",
+  "venue": "arXiv:2312.06942",
+  "url": "https://arxiv.org/abs/2312.06942",
+  "type": "preprint"
+ },
+ "bhatt2025": {
+  "authors": "Bhatt, A., et al. (Redwood Research)",
+  "date": "Apr 2025",
+  "title": "Ctrl-Z: Controlling AI Agents via Resampling",
+  "venue": "arXiv:2504.10374",
+  "url": "https://arxiv.org/abs/2504.10374",
+  "type": "preprint"
+ },
+ "openai_monitoring2026": {
+  "authors": "OpenAI",
+  "date": "19 Mar 2026",
+  "title": "How we monitor internal coding agents for misalignment",
+  "venue": "",
+  "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
+  "type": "official"
+ },
+ "metr_redteam2026": {
+  "authors": "METR",
+  "date": "22 Oct 2026",
+  "title": "Red-Teaming OpenAI's Internal Agent Monitoring Systems",
+  "venue": "",
+  "url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/",
+  "type": "report"
+ },
+ "openai_scheming2025": {
+  "authors": "OpenAI",
+  "date": "17 Sep 2025",
+  "title": "Detecting and reducing scheming in AI models",
+  "venue": "",
+  "url": "https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/",
+  "type": "official"
+ },
+ "schoen2025": {
+  "authors": "Schoen, B., et al. (Apollo Research & OpenAI)",
+  "date": "Sep 2025",
+  "title": "Stress Testing Deliberative Alignment for Anti-Scheming Training",
+  "venue": "arXiv:2509.15541",
+  "url": "https://arxiv.org/abs/2509.15541",
+  "type": "preprint"
+ },
+ "khan2024": {
+  "authors": "Khan, A., Hughes, J., Valentine, D., et al.",
+  "date": "Feb 2024",
+  "title": "Debating with More Persuasive LLMs Leads to More Truthful Answers",
+  "venue": "ICML 2024; arXiv:2402.06782",
+  "url": "https://arxiv.org/abs/2402.06782",
+  "type": "paper"
+ },
+ "engels2025": {
+  "authors": "Engels, J., Baek, D. D., Kantamneni, S. & Tegmark, M.",
+  "date": "Apr 2025",
+  "title": "Scaling Laws For Scalable Oversight",
+  "venue": "NeurIPS 2025; arXiv:2504.18530",
+  "url": "https://arxiv.org/abs/2504.18530",
+  "type": "paper"
+ },
+ "anthropic_constitution2026": {
+  "authors": "Anthropic",
+  "date": "22 Jan 2026",
+  "title": "Claude's new constitution",
+  "venue": "",
+  "url": "https://www.anthropic.com/news/claude-new-constitution",
+  "type": "official"
+ },
+ "openai_modelspec2026": {
+  "authors": "OpenAI",
+  "date": "29 Oct 2026",
+  "title": "An updated Model Spec for more capable and beneficial AI",
+  "venue": "",
+  "url": "https://openai.com/index/updated-model-spec/",
+  "type": "official"
+ },
+ "aisi_alignment_project2026": {
+  "authors": "UK AI Security Institute",
+  "date": "19 Feb 2026",
+  "title": "Funding 60 projects to advance AI alignment research",
+  "venue": "",
+  "url": "https://www.aisi.gov.uk/blog/funding-60-projects-to-advance-ai-alignment-research",
+  "type": "official"
+ },
+ "singapore2025": {
+  "authors": "Bengio, Y., et al.",
+  "date": "Jun 2025",
+  "title": "The Singapore Consensus on Global AI Safety Research Priorities",
+  "venue": "arXiv:2506.20702",
+  "url": "https://arxiv.org/abs/2506.20702",
+  "type": "report"
+ },
+ "iasr2026": {
+  "authors": "Bengio, Y. (Chair), et al.",
+  "date": "3 Feb 2026",
+  "title": "International AI Safety Report 2026",
+  "venue": "",
+  "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+  "type": "report"
+ },
+ "aisi_letter2026": {
+  "authors": "de Zoete, H. & Burnikell, N. (UK AI Security Institute)",
+  "date": "29 Nov 2026",
+  "title": "Letter to the Prime Minister from the AI Security Institute",
+  "venue": "GOV.UK",
+  "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+  "type": "official"
+ },
+ "anthropic_transparency": {
+  "authors": "Anthropic",
+  "date": "accessed Dec 2026",
+  "title": "Anthropic Transparency Hub",
+  "venue": "",
+  "url": "https://www.anthropic.com/transparency",
+  "type": "official"
+ },
+ "gdm_fsf": {
+  "authors": "Google DeepMind",
+  "date": "22 Sep 2025, updated 17 Apr 2026",
+  "title": "Strengthening our Frontier Safety Framework",
+  "venue": "",
+  "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/",
+  "type": "official"
+ },
+ "barrett2026": {
+  "authors": "Barrett, A., et al.",
+  "date": "Apr 2026",
+  "title": "Lessons from External Review of DeepMind's Scheming Inability Safety Case",
+  "venue": "arXiv:2604.21964",
+  "url": "https://arxiv.org/abs/2604.21964",
+  "type": "preprint"
+ },
+ "vals_swebench": {
+  "authors": "Vals AI",
+  "date": "accessed 2 Dec 2026",
+  "title": "SWE-bench benchmark (archived as saturated)",
+  "venue": "",
+  "url": "https://www.vals.ai/benchmarks/swebench",
+  "type": "data"
+ },
+ "openai_swev2026": {
+  "authors": "OpenAI",
+  "date": "23 Feb 2026",
+  "title": "Why we no longer evaluate SWE-bench Verified",
+  "venue": "",
+  "url": "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/",
+  "type": "official"
+ },
+ "scale_swepro": {
+  "authors": "Scale AI",
+  "date": "accessed 2 Dec 2026",
+  "title": "SWE-Bench Pro (public) leaderboard",
+  "venue": "",
+  "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public",
+  "type": "data"
+ },
+ "openai_gpt55": {
+  "authors": "OpenAI",
+  "date": "23 Apr 2026",
+  "title": "Introducing GPT-5.5",
+  "venue": "",
+  "url": "https://openai.com/index/introducing-gpt-5-5/",
+  "type": "official"
+ },
+ "osworld": {
+  "authors": "XLANG Lab",
+  "date": "accessed 2 Dec 2026",
+  "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+  "venue": "",
+  "url": "https://osworld-v1.xlang.ai/",
+  "type": "data"
+ },
+ "openai_astra": {
+  "authors": "OpenAI",
+  "date": "3 Sep 2026",
+  "title": "GPT-6 Astra: A new generation of intelligence",
+  "venue": "",
+  "url": "https://openai.com/index/gpt-6-astra/",
+  "type": "official"
+ },
+ "tbench": {
+  "authors": "Terminal-Bench",
+  "date": "accessed 2 Dec 2026",
+  "title": "Terminal-Bench leaderboard",
+  "venue": "",
+  "url": "https://www.tbench.ai/leaderboard",
+  "type": "data"
+ },
+ "openai_research_accel": {
+  "authors": "OpenAI",
+  "date": "6 Sep 2026",
+  "title": "Research acceleration: The view inside OpenAI",
+  "venue": "",
+  "url": "https://openai.com/index/research-acceleration-view-inside-openai/",
+  "type": "official"
+ },
+ "arc_leaderboard": {
+  "authors": "ARC Prize Foundation",
+  "date": "accessed 2 Dec 2026",
+  "title": "ARC-AGI Leaderboard",
+  "venue": "",
+  "url": "https://arcprize.org/leaderboard",
+  "type": "data"
+ },
+ "arcagi3_paper": {
+  "authors": "ARC Prize Foundation",
+  "date": "Mar 2026",
+  "title": "ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence",
+  "venue": "arXiv:2603.24621",
+  "url": "https://arxiv.org/abs/2603.24621",
+  "type": "preprint"
+ },
+ "arc2025_results": {
+  "authors": "ARC Prize Foundation",
+  "date": "5 Dec 2025",
+  "title": "ARC Prize 2025 Results and Analysis",
+  "venue": "",
+  "url": "https://arcprize.org/blog/arc-prize-2025-results-analysis",
+  "type": "report"
+ },
+ "phan2025": {
+  "authors": "Phan, L., Gatti, A., Han, Z., et al. (CAIS & Scale AI)",
+  "date": "Jan 2025",
+  "title": "Humanity's Last Exam",
+  "venue": "arXiv:2501.14249",
+  "url": "https://arxiv.org/abs/2501.14249",
+  "type": "preprint"
+ },
+ "scale_hle": {
+  "authors": "Scale AI",
+  "date": "accessed 2 Dec 2026",
+  "title": "Humanity's Last Exam leaderboard",
+  "venue": "",
+  "url": "https://labs.scale.com/leaderboard/humanitys_last_exam",
+  "type": "data"
+ },
+ "glazer2024": {
+  "authors": "Glazer, E., et al. (Epoch AI)",
+  "date": "Nov 2024",
+  "title": "FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI",
+  "venue": "arXiv:2411.04872",
+  "url": "https://arxiv.org/abs/2411.04872",
+  "type": "preprint"
+ },
+ "epoch_brief_sep2026": {
+  "authors": "Epoch AI",
+  "date": "12 Sep 2026",
+  "title": "The Epoch Brief, September 12, 2026",
+  "venue": "Epoch AI newsletter",
+  "url": "https://epochai.substack.com/p/the-epoch-brief-september-12-2026",
+  "type": "report"
+ },
+ "gdm_imo2025": {
+  "authors": "Google DeepMind",
+  "date": "Jul 2025",
+  "title": "Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad",
+  "venue": "",
+  "url": "https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+  "type": "official"
+ },
+ "afp_imo2026": {
+  "authors": "AFP via The Star",
+  "date": "23 Jul 2026",
+  "title": "AI catches up with humans to score 100% at top maths contest",
+  "venue": "The Star (Malaysia)",
+  "url": "https://www.thestar.com.my/tech/tech-news/2026/07/23/ai-catches-up-with-humans-to-score-100-at-top-maths-contest",
+  "type": "news"
+ },
+ "openai_erdos2026": {
+  "authors": "OpenAI",
+  "date": "20 May 2026",
+  "title": "An OpenAI model has disproved a central conjecture in discrete geometry",
+  "venue": "",
+  "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+  "type": "official"
+ },
+ "metr_anthropic_accel": {
+  "authors": "METR",
+  "date": "5 Nov 2026",
+  "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+  "venue": "",
+  "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment",
+  "type": "report"
+ },
+ "wijk2024": {
+  "authors": "Wijk, H., Lin, T., Becker, J., et al. (METR)",
+  "date": "Nov 2024",
+  "title": "RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts",
+  "venue": "arXiv:2411.15114",
+  "url": "https://arxiv.org/abs/2411.15114",
+  "type": "preprint"
+ },
+ "mlebench": {
+  "authors": "OpenAI",
+  "date": "accessed 2 Dec 2026",
+  "title": "MLE-bench (repository and leaderboard)",
+  "venue": "GitHub",
+  "url": "https://github.com/openai/mle-bench",
+  "type": "data"
+ },
+ "gdm_alphaevolve2026": {
+  "authors": "Google DeepMind",
+  "date": "7 May 2026",
+  "title": "AlphaEvolve: Gemini-powered coding agent scaling impact across fields",
+  "venue": "",
+  "url": "https://deepmind.google/blog/alphaevolve-impact/",
+  "type": "official"
+ },
+ "pan2024": {
+  "authors": "Pan, X., Dai, J., Fan, Y. & Yang, M. (Fudan University)",
+  "date": "Dec 2024",
+  "title": "Frontier AI systems have surpassed the self-replicating red line",
+  "venue": "arXiv:2412.12140",
+  "url": "https://arxiv.org/abs/2412.12140",
+  "type": "preprint"
+ },
+ "replibench2025": {
+  "authors": "Black, S., et al. (UK AI Security Institute)",
+  "date": "Apr 2025",
+  "title": "RepliBench: Evaluating the Autonomous Replication Capabilities of Language Model Agents",
+  "venue": "arXiv:2504.18565",
+  "url": "https://arxiv.org/abs/2504.18565",
+  "type": "preprint"
+ },
+ "anthropic_espionage2025": {
+  "authors": "Anthropic",
+  "date": "13 Nov 2025",
+  "title": "Disrupting the first reported AI-orchestrated cyber espionage campaign",
+  "venue": "",
+  "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
+  "type": "report"
+ },
+ "darpa_aixcc": {
+  "authors": "DARPA",
+  "date": "8 Aug 2025",
+  "title": "AI Cyber Challenge marks pivotal inflection point for cyber defense",
+  "venue": "",
+  "url": "https://www.darpa.mil/news/2025/aixcc-results",
+  "type": "official"
+ },
+ "xbow2025": {
+  "authors": "XBOW",
+  "date": "24 Jun 2025",
+  "title": "How XBOW ranked #1 in autonomous penetration testing",
+  "venue": "",
+  "url": "https://xbow.com/blog/top-1-how-xbow-did-it",
+  "type": "report"
+ },
+ "anthropic_mythos_preview": {
+  "authors": "Anthropic",
+  "date": "7 Apr 2026",
+  "title": "Claude Mythos Preview's cybersecurity capabilities",
+  "venue": "",
+  "url": "https://www.anthropic.com/research/mythos-preview",
+  "type": "report"
+ },
+ "anthropic_glasswing": {
+  "authors": "Anthropic",
+  "date": "22 May 2026",
+  "title": "Project Glasswing: An initial update",
+  "venue": "",
+  "url": "https://www.anthropic.com/research/glasswing-initial-update",
+  "type": "report"
+ },
+ "aisi_cyber_speed2026": {
+  "authors": "UK AI Security Institute",
+  "date": "13 May 2026",
+  "title": "How fast is autonomous AI cyber capability advancing?",
+  "venue": "",
+  "url": "https://aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing",
+  "type": "report"
+ },
+ "ieee_moltbook": {
+  "authors": "IEEE Spectrum",
+  "date": "12 Feb 2026",
+  "title": "Moltbook, the AI Agent Network, Heralds a Messy Future",
+  "venue": "IEEE Spectrum",
+  "url": "https://spectrum.ieee.org/moltbook-agentic-ai-agents-openclaw",
+  "type": "news"
+ },
+ "wiz_moltbook": {
+  "authors": "Wiz Research",
+  "date": "2 Feb 2026",
+  "title": "Hacking Moltbook: AI Social Network Reveals 1.5M API Keys",
+  "venue": "",
+  "url": "https://www.wiz.io/blog/exposed-moltbook-database-reveals-millions-of-api-keys",
+  "type": "report"
+ },
+ "oecd_pocketos": {
+  "authors": "OECD AI Incidents Monitor",
+  "date": "27 Apr 2026",
+  "title": "AI Coding Agent Deletes PocketOS Production Database and Backups in 9 Seconds",
+  "venue": "",
+  "url": "https://oecd.ai/en/incidents/2026-04-27-6153",
+  "type": "data"
+ },
+ "patwardhan2025": {
+  "authors": "Patwardhan, T., et al. (OpenAI)",
+  "date": "Oct 2025",
+  "title": "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks",
+  "venue": "arXiv:2510.04374",
+  "url": "https://arxiv.org/abs/2510.04374",
+  "type": "preprint"
+ },
+ "rli2025": {
+  "authors": "Mazeika, M., et al. (CAIS & Scale AI)",
+  "date": "Oct 2025",
+  "title": "Remote Labor Index: Measuring AI Automation of Remote Work",
+  "venue": "arXiv:2510.26787",
+  "url": "https://arxiv.org/abs/2510.26787",
+  "type": "preprint"
+ },
+ "scale_rli": {
+  "authors": "Scale AI",
+  "date": "accessed 2 Dec 2026",
+  "title": "Remote Labor Index leaderboard",
+  "venue": "",
+  "url": "https://labs.scale.com/leaderboard/rli",
+  "type": "data"
+ },
+ "cais_rli2026": {
+  "authors": "Center for AI Safety",
+  "date": "1 Jul 2026",
+  "title": "A Significant Increase in Digital Labor Automation",
+  "venue": "",
+  "url": "https://safe.ai/blog/significant-increase-in-digital-labor-automation",
+  "type": "report"
+ },
+ "brynjolfsson2026": {
+  "authors": "Brynjolfsson, E., Chandar, B. & Chen, R. (Stanford Digital Economy Lab)",
+  "date": "12 Aug 2026",
+  "title": "No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened (Canaries in the Coal Mine, August 2026 update)",
+  "venue": "",
+  "url": "https://digitaleconomy.stanford.edu/news/canariesaug26/",
+  "type": "report"
+ },
+ "census2026": {
+  "authors": "Orr, C., Tucker, L. C. & Warren, L. (U.S. Census Bureau)",
+  "date": "Sep 2026",
+  "title": "Graduating into Disruption: Labor Market Outcomes for AI-Exposed College Majors",
+  "venue": "CES Working Paper 26-56",
+  "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-56.html",
+  "type": "paper"
+ },
+ "nber_w35796": {
+  "authors": "Fairlie, R. W. & Wu, J.",
+  "date": "Sep 2026",
+  "title": "The Early Impacts of AI on Employment among Recent College Graduates",
+  "venue": "NBER Working Paper 35796",
+  "url": "https://www.nber.org/papers/w35796",
+  "type": "paper"
+ },
+ "epoch_trends": {
+  "authors": "Epoch AI",
+  "date": "updated 5 Nov 2026",
+  "title": "Trends in Artificial Intelligence",
+  "venue": "",
+  "url": "https://epoch.ai/trends",
+  "type": "data"
+ },
+ "epoch_stargate": {
+  "authors": "Epoch AI",
+  "date": "updated 1 Nov 2026",
+  "title": "Frontier Data Centers directory: OpenAI Stargate Abilene",
+  "venue": "",
+  "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene",
+  "type": "data"
+ },
+ "irishtimes_capex": {
+  "authors": "Irish Times (FT data)",
+  "date": "30 Apr 2026",
+  "title": "Google outpaces rivals as Big Tech's AI spending plans rise to $725bn",
+  "venue": "The Irish Times",
+  "url": "https://www.irishtimes.com/business/2026/04/30/google-outpaces-rivals-as-big-techs-ai-spending-plans-rise-to-725bn/",
+  "type": "news"
+ },
+ "ai2027": {
+  "authors": "Kokotajlo, D., Alexander, S., Larsen, T., Lifland, E. & Dean, R. (AI Futures Project)",
+  "date": "3 Apr 2025",
+  "title": "AI 2027",
+  "venue": "",
+  "url": "https://ai-2027.com/",
+  "type": "report"
+ },
+ "aifp_q35_2026": {
+  "authors": "AI Futures Project",
+  "date": "10 Nov 2026",
+  "title": "Q3.5 Timelines Update: Looks Like the Intelligence Explosion Will Happen in 2027",
+  "venue": "AI Alignment Forum",
+  "url": "https://www.alignmentforum.org/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion",
+  "type": "essay"
+ },
+ "aifp_q1_2026": {
+  "authors": "AI Futures Project",
+  "date": "2 Apr 2026",
+  "title": "Q1 2026 timelines update",
+  "venue": "LessWrong",
+  "url": "https://www.lesswrong.com/posts/XLLjqMxETva3ABtsK/q1-2026-timelines-update",
+  "type": "essay"
+ },
+ "epoch_2030": {
+  "authors": "Owen, D. (Epoch AI)",
+  "date": "16 Sep 2025",
+  "title": "What will AI look like in 2030?",
+  "venue": "",
+  "url": "https://epoch.ai/blog/what-will-ai-look-like-in-2030",
+  "type": "report"
+ },
+ "eighty_k_when": {
+  "authors": "Todd, B. (80,000 Hours)",
+  "date": "Mar 2025, updated 2026",
+  "title": "Shrinking AGI timelines: a review of expert forecasts",
+  "venue": "",
+  "url": "https://80000hours.org/agi/guide/when",
+  "type": "essay"
+ },
+ "fortune_astra": {
+  "authors": "Fortune",
+  "date": "3 Sep 2026",
+  "title": "OpenAI launches GPT-6 Astra, its most powerful model yet",
+  "venue": "Fortune",
+  "url": "https://www.fortune.com/2026/09/03/openai-debuts-gpt-6-astra-computer-use-greg-brockman-says-start-of-agi/",
+  "type": "news"
+ },
+ "computerworld_hassabis": {
+  "authors": "Computerworld",
+  "date": "May 2026",
+  "title": "AGI could be here in three years, says DeepMind CEO",
+  "venue": "Computerworld",
+  "url": "https://www.computerworld.com/article/4178398/deepmind-ceo-agi-could-be-here-in-three-years.html",
+  "type": "news"
+ },
+ "anthropic_asl3": {
+  "authors": "Anthropic",
+  "date": "22 May 2025",
+  "title": "Activating AI Safety Level 3 Protections",
+  "venue": "",
+  "url": "https://www.anthropic.com/news/activating-asl3-protections",
+  "type": "official"
+ },
+ "anthropic_rsp": {
+  "authors": "Anthropic",
+  "date": "v3.4, effective 8 Jul 2026",
+  "title": "Anthropic's Responsible Scaling Policy",
+  "venue": "",
+  "url": "https://www.anthropic.com/responsible-scaling-policy",
+  "type": "official"
+ },
+ "anthropic_rsp3": {
+  "authors": "Anthropic",
+  "date": "24 Feb 2026",
+  "title": "Responsible Scaling Policy Version 3.0",
+  "venue": "",
+  "url": "https://www.anthropic.com/news/responsible-scaling-policy-v3",
+  "type": "official"
+ },
+ "govai_rsp3": {
+  "authors": "Williams, J. & Freund, L. (Centre for the Governance of AI)",
+  "date": "5 Mar 2026",
+  "title": "Anthropic's RSP v3.0: How it Works, What's Changed, and Some Reflections",
+  "venue": "",
+  "url": "https://www.governance.ai/analysis/anthropics-rsp-v3-0-how-it-works-whats-changed-and-some-reflections",
+  "type": "report"
+ },
+ "anthropic_glasswing_launch": {
+  "authors": "Anthropic",
+  "date": "7 Apr 2026",
+  "title": "Project Glasswing: Securing critical software for the AI era",
+  "venue": "",
+  "url": "https://www.anthropic.com/glasswing",
+  "type": "official"
+ },
+ "openai_pf2": {
+  "authors": "OpenAI",
+  "date": "15 Apr 2025",
+  "title": "Our updated Preparedness Framework",
+  "venue": "",
+  "url": "https://openai.com/index/updating-our-preparedness-framework/",
+  "type": "official"
+ },
+ "openai_codex53": {
+  "authors": "OpenAI",
+  "date": "5 Feb 2026",
+  "title": "GPT-5.3-Codex System Card",
+  "venue": "",
+  "url": "https://openai.com/index/gpt-5-3-codex-system-card",
+  "type": "official"
+ },
+ "openai_critical_cyber": {
+  "authors": "OpenAI",
+  "date": "1 Sep 2026",
+  "title": "Responding to the next frontier of critical cyber capabilities",
+  "venue": "",
+  "url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
+  "type": "official"
+ },
+ "openai_path_astra": {
+  "authors": "OpenAI",
+  "date": "Aug–Sep 2026",
+  "title": "Path to Astra: critical capabilities and frontier safeguards",
+  "venue": "",
+  "url": "https://openai.com/blog/path-to-astra/",
+  "type": "official"
+ },
+ "gdm_frontier_safety": {
+  "authors": "Google DeepMind",
+  "date": "v3.1, 17 Apr 2026",
+  "title": "Frontier safety at Google DeepMind",
+  "venue": "",
+  "url": "https://deepmind.google/frontier-safety/",
+  "type": "official"
+ },
+ "meta_scaling2026": {
+  "authors": "Meta",
+  "date": "8 Apr 2026",
+  "title": "Scaling How We Build and Test Our Most Advanced AI",
+  "venue": "",
+  "url": "https://ai.meta.com/blog/scaling-how-we-build-test-advanced-ai/",
+  "type": "official"
+ },
+ "meta_msf2026": {
+  "authors": "Meta",
+  "date": "Oct 2026",
+  "title": "Meta Superintelligence Scaling Framework v2.1",
+  "venue": "",
+  "url": "https://research.meta.ai/static/meta-superintelligence-scaling-framework",
+  "type": "official"
+ },
+ "metr_common2025": {
+  "authors": "METR",
+  "date": "9 Dec 2025",
+  "title": "Common Elements of Frontier AI Safety Policies (December 2025 Update)",
+  "venue": "",
+  "url": "https://metr.org/blog/2025-12-09-common-elements-of-frontier-ai-safety-policies/",
+  "type": "report"
+ },
+ "metr_fsp": {
+  "authors": "METR",
+  "date": "accessed 2 Dec 2026",
+  "title": "Frontier AI safety policies tracker",
+  "venue": "",
+  "url": "https://metr.org/fsp",
+  "type": "data"
+ },
+ "seoul2024": {
+  "authors": "UK Department for Science, Innovation and Technology",
+  "date": "21 May 2024",
+  "title": "Frontier AI Safety Commitments, AI Seoul Summit 2024",
+  "venue": "GOV.UK",
+  "url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+  "type": "official"
+ },
+ "wh_accord2026": {
+  "authors": "The American Presidency Project (UC Santa Barbara)",
+  "date": "29 Sep 2026",
+  "title": "White House Accord on Super Intelligence",
+  "venue": "",
+  "url": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence",
+  "type": "official"
+ },
+ "hf_intrusion": {
+  "authors": "Hugging Face",
+  "date": "27 Jul 2026",
+  "title": "Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 incident",
+  "venue": "",
+  "url": "https://huggingface.co/blog/agent-intrusion-technical-timeline",
+  "type": "report"
+ },
+ "caisi_deepseek": {
+  "authors": "NIST, Center for AI Standards and Innovation",
+  "date": "1 May 2026",
+  "title": "CAISI Evaluation of DeepSeek V4 Pro",
+  "venue": "",
+  "url": "https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro",
+  "type": "official"
+ },
+ "nist_caissi": {
+  "authors": "NIST",
+  "date": "accessed 2 Dec 2026",
+  "title": "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)",
+  "venue": "",
+  "url": "https://www.nist.gov/caissi",
+  "type": "official"
+ },
+ "intl_network2025": {
+  "authors": "UK Department for Science, Innovation and Technology",
+  "date": "9 Dec 2025",
+  "title": "Efforts to share best practices on AI measurement and evaluations driven forward through the International Network for Advanced AI Measurement, Evaluation and Science",
+  "venue": "GOV.UK",
+  "url": "https://www.gov.uk/government/news/efforts-to-share-best-practices-on-ai-measurement-and-evaluations-driven-forward-through-the-international-network-for-advanced-ai-measurement-evalua",
+  "type": "official"
+ },
+ "eu_cop": {
+  "authors": "European Commission",
+  "date": "updated 25 Nov 2026",
+  "title": "The General-Purpose AI Code of Practice",
+  "venue": "Shaping Europe's digital future",
+  "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+  "type": "official"
+ },
+ "eu_enforcement": {
+  "authors": "European Commission, AI Act Service Desk",
+  "date": "accessed 2 Dec 2026",
+  "title": "The Commission's enforcement powers related to AI Act obligations for providers of the most advanced models",
+  "venue": "",
+  "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/faq/commissions-enforcement-powers-related-ai-act-obligations-providers-most-advanced-models",
+  "type": "official"
+ },
+ "eu_omnibus": {
+  "authors": "European Parliament & Council of the EU",
+  "date": "2026",
+  "title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI)",
+  "venue": "Official Journal of the EU",
+  "url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng",
+  "type": "law"
+ },
+ "gibson_omnibus": {
+  "authors": "Gibson Dunn",
+  "date": "2026",
+  "title": "EU AI Act Omnibus Agreement: Postponed High-Risk Deadlines and Other Key Changes",
+  "venue": "",
+  "url": "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/",
+  "type": "report"
+ },
+ "carnegie_sb53": {
+  "authors": "Carnegie Endowment for International Peace",
+  "date": "10 Nov 2026",
+  "title": "Trust but Verify: Implementing Frontier AI Policy in California and Beyond",
+  "venue": "",
+  "url": "https://carnegieendowment.org/china/research/2026/11/trust-but-verify-implementing-frontier-ai-policy-in-california-and-beyond",
+  "type": "report"
+ },
+ "ny_raise": {
+  "authors": "Office of Governor Kathy Hochul",
+  "date": "19 Dec 2025",
+  "title": "Governor Hochul signs nation-leading legislation to require AI frameworks for AI frontier models",
+  "venue": "",
+  "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
+  "type": "official"
+ },
+ "ny_raise_impl": {
+  "authors": "Office of Governor Kathy Hochul",
+  "date": "21 Sep 2026",
+  "title": "Governor Hochul announces next steps to regulate AI safety",
+  "venue": "",
+  "url": "https://governor.ny.gov/news/video-audio-photos-rush-transcript-ai-safety-governor-hochul-announces-next-steps-regulate",
+  "type": "official"
+ },
+ "us_eo14365": {
+  "authors": "The White House",
+  "date": "11 Dec 2025",
+  "title": "Ensuring a National Policy Framework for Artificial Intelligence (Executive Order 14365)",
+  "venue": "",
+  "url": "https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/",
+  "type": "law"
+ },
+ "us_framework2026": {
+  "authors": "The White House",
+  "date": "20 Mar 2026",
+  "title": "National Policy Framework for Artificial Intelligence: Legislative Recommendations",
+  "venue": "",
+  "url": "https://www.whitehouse.gov/wp-content/uploads/2026/03/03.20.26-National-Policy-Framework-for-Artificial-Intelligence-Legislative-Recommendations.pdf",
+  "type": "official"
+ },
+ "china_framework2": {
+  "authors": "China Daily",
+  "date": "15 Sep 2025",
+  "title": "New AI safety governance framework unveiled",
+  "venue": "China Daily",
+  "url": "https://www.chinadaily.com.cn/a/202509/15/WS68c7fd4ea3108622abca0dde.html",
+  "type": "news"
+ },
+ "china_actionplan": {
+  "authors": "Ministry of Foreign Affairs of the PRC",
+  "date": "Jul 2025",
+  "title": "Global AI Governance Action Plan",
+  "venue": "",
+  "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202507/t20250729_11679232.html",
+  "type": "official"
+ },
+ "iapp_kingsspeech": {
+  "authors": "IAPP",
+  "date": "14 May 2026",
+  "title": "King's Speech signals diffuse UK digital policy agenda, but no AI bill",
+  "venue": "",
+  "url": "https://iapp.org/news/a/king-s-speech-signals-diffuse-uk-digital-policy-agenda-but-no-ai-bill",
+  "type": "news"
+ },
+ "un_panel2026": {
+  "authors": "UN News",
+  "date": "5 Jul 2026",
+  "title": "Global push for AI governance amid warnings of 'catastrophic harm'",
+  "venue": "UN News",
+  "url": "https://news.un.org/en/story/2026/07/1167862",
+  "type": "news"
+ },
+ "india_delhi2026": {
+  "authors": "All India Radio News",
+  "date": "21 Feb 2026",
+  "title": "India AI Impact Summit 2026 adopts New Delhi Declaration",
+  "venue": "",
+  "url": "https://www.newsonair.gov.in/india-ai-impact-summit-2026-adopts-new-delhi-declaration",
+  "type": "news"
+ },
+ "redlines": {
+  "authors": "Global Call for AI Red Lines",
+  "date": "Sep 2025",
+  "title": "Call for red lines to prevent unacceptable AI risks",
+  "venue": "",
+  "url": "https://red-lines.ai/",
+  "type": "official"
+ },
+ "fli_statement": {
+  "authors": "Future of Life Institute",
+  "date": "22 Oct 2025",
+  "title": "Statement on Superintelligence",
+  "venue": "",
+  "url": "https://superintelligence-statement.org/",
+  "type": "official"
+ },
+ "fli_index": {
+  "authors": "Future of Life Institute",
+  "date": "Summer 2026",
+  "title": "AI Safety Index — Summer 2026",
+  "venue": "",
+  "url": "https://futureoflife.org/index",
+  "type": "report"
+ },
+ "fli_index_w25": {
+  "authors": "Future of Life Institute",
+  "date": "Dec 2025",
+  "title": "AI Safety Index (Winter 2025)",
+  "venue": "",
+  "url": "https://futureoflife.org/ai-safety-index-winter-2025/",
+  "type": "report"
+ },
+ "saferai": {
+  "authors": "SaferAI",
+  "date": "Jul 2026",
+  "title": "SaferAI Frontier Risk Management Tracker",
+  "venue": "",
+  "url": "https://tracker.safer-ai.org/",
+  "type": "data"
+ },
+ "ailabwatch": {
+  "authors": "AI Lab Watch",
+  "date": "Sep 2025 (final)",
+  "title": "AI Lab Watch",
+  "venue": "",
+  "url": "https://ailabwatch.org/",
+  "type": "data"
+ },
+ "oecd_aim": {
+  "authors": "OECD.AI",
+  "date": "accessed 2 Dec 2026",
+  "title": "AI Incidents and Hazards Monitor",
+  "venue": "",
+  "url": "https://oecd.ai/en/incidents",
+  "type": "data"
+ },
+ "tc_coxon": {
+  "authors": "TechCrunch",
+  "date": "9 Sep 2026",
+  "title": "'Gambling with our lives': Anthropic researcher quits, warns against self-improving AI",
+  "venue": "TechCrunch",
+  "url": "https://techcrunch.com/2026/09/09/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai/",
+  "type": "news"
+ },
+ "iasr2025": {
+  "authors": "Bengio, Y. (Chair), et al.",
+  "date": "Jan 2025",
+  "title": "International AI Safety Report",
+  "venue": "",
+  "url": "https://internationalaisafetyreport.org/",
+  "type": "report"
+ }
+}
